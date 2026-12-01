@@ -2,7 +2,7 @@
 
 A curated list of awesome directories
 
-> **2,325 items in 72 categories.** The full list is too large for one GitHub page, so each category has its own page. You can also browse and search everything on [dir.ever.works](https://dir.ever.works).
+> **2,326 items in 72 categories.** The full list is too large for one GitHub page, so each category has its own page. You can also browse and search everything on [dir.ever.works](https://dir.ever.works).
 
 ## 📑 Categories
 
@@ -68,7 +68,7 @@ A curated list of awesome directories
 - [IoT](categories/iot.md) (8)
 - [Launch Directories](categories/launch-directories.md) (1)
 - [Llm Awesome Meta Lists](categories/llm-awesome-meta-lists.md) (33)
-- [Machine Learning Ai](categories/machine-learning-ai.md) (95)
+- [Machine Learning Ai](categories/machine-learning-ai.md) (96)
 - [Mobile Development](categories/mobile-development.md) (7)
 - [Music Directories](categories/music-directories.md) (1)
 - [Quantum Computing](categories/quantum-computing.md) (1)
