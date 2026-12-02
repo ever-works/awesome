@@ -2,7 +2,7 @@
 
 A curated list of awesome directories
 
-> **2,326 items in 72 categories.** The full list is too large for one GitHub page, so each category has its own page. You can also browse and search everything on [dir.ever.works](https://dir.ever.works).
+> **2,327 items in 72 categories.** The full list is too large for one GitHub page, so each category has its own page. You can also browse and search everything on [dir.ever.works](https://dir.ever.works).
 
 ## 📑 Categories
 
@@ -61,7 +61,7 @@ A curated list of awesome directories
 - [Email](categories/email.md) (1)
 - [Events](categories/events.md) (1)
 - [FTP Search](categories/ftp-search.md) (2)
-- [Game Development](categories/game-development.md) (17)
+- [Game Development](categories/game-development.md) (18)
 - [Hardware](categories/hardware.md) (12)
 - [Inception Awesome Metas](categories/inception-awesome-metas.md) (1)
 - [Inception Level Metas](categories/inception-level-metas.md) (2)
